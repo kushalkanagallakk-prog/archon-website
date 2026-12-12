@@ -23,7 +23,7 @@ Netlify is another free static-hosting option: drag the extracted project folder
 
 - Replace the placeholder release messaging when real Windows/Android builds are ready.
 - Add real download URLs to the platform cards when you have release files.
-- Add your preferred contact or community link if you want visitors to follow project updates.
+- The Contact section uses `mailto:archonaiassistant5@gmail.com` to open the visitor's email app. It does not send messages through the website or store visitor data.
 - The update button currently displays an on-page message only; it does not collect email addresses because no mailing-list service/backend is connected.
 
 ## Files
